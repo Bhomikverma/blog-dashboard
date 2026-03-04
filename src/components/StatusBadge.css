@@ -1,0 +1,24 @@
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-badge.approved {
+  background: var(--color-approved-bg);
+  color: var(--color-approved);
+}
+
+.status-badge.rejected {
+  background: var(--color-rejected-bg);
+  color: var(--color-rejected);
+}
+
+.status-badge.pending {
+  background: var(--color-pending-bg);
+  color: var(--color-pending);
+}
